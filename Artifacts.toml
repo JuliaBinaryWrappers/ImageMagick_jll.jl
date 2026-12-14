@@ -1,174 +1,174 @@
 [[ImageMagick]]
 arch = "aarch64"
-git-tree-sha1 = "9ce80a07e95b23f3934d02c875dc374df8ea77f7"
+git-tree-sha1 = "02ef75c435c0709e0eaba4d215bbb1085f164467"
 os = "macos"
 
     [[ImageMagick.download]]
-    sha256 = "656303cf3996d5f14c774d7beca807855e9a226029e11a50717dcd86fdf59c16"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.aarch64-apple-darwin.tar.gz"
+    sha256 = "45ce5480dcc52158606b01459e9c31b4de320d300b3f4bb192a20c28db57e5ae"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.aarch64-apple-darwin.tar.gz"
 [[ImageMagick]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "966dea0af7e5cacb0e291f128548a25f7f224e34"
+git-tree-sha1 = "6e6c94d781a87f4008d699d7f22403a71c8786a9"
 libc = "glibc"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "3c3d60de37ff628e1d26e97e0d241ddcb0483d60da8d4448a6d433cc8b8322a0"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "dba768f8924ac652c76174dac234ba7dbd18caa2bca2ffa759256dd4e8e67c86"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.aarch64-linux-gnu-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "29bf051dffe3e5fbe4c288f91a7d36f87ce471e4"
+git-tree-sha1 = "64e2c2cad02a0e13835ea2c197dacfe9e497d685"
 libc = "musl"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "a5f47e4a815ece40f6cccb4ca5da07a44012c381ce86a983971d8ed700b07f2e"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "af452ae8bed7be94ea04e5015dcc92fd417f7f95ef21b507effe7c2eccb13c40"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.aarch64-linux-musl-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "aarch64"
-git-tree-sha1 = "321cf7b8275af85d10c6fda9848e990eed3f43e9"
+git-tree-sha1 = "f1ad720d35dd20a30ddc50636b0c368d284239f4"
 os = "freebsd"
 
     [[ImageMagick.download]]
-    sha256 = "4d2cf926d9617bc8c796268b64646ba37f6471e577dd17058d76cebbd9a7b044"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "664f98535d7e9040220e8b723f10e52150678508a26f0dfc070067b0ef4da728"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.aarch64-unknown-freebsd.tar.gz"
 [[ImageMagick]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "21069d73c42e1ed69f6a594c2495b5d613668225"
+git-tree-sha1 = "6d5334327e3a4520cb0070c4f6797337da8458ac"
 libc = "glibc"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "def9f1217be274fc295fc27c3da3c5265fa0f77319795f12d5163aa48e9103f3"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "0413d830cffcf906f65f5c76d3f87efffd2407e068892ca956e7bf27aad50bb4"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b54c83d4d139fbe52c567ec42b1a74eb20d12fdd"
+git-tree-sha1 = "dc70cf0dfd3801fe35cebfec33e7dc857958c424"
 libc = "musl"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "ce82566616d0ce4e7afd06b59081be5c7527973d2279f30dda60842cbb6d3df8"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "07899e66ae71bf1ef6ac47ba089bd508d260b521138c8b33f26ad01c04da52dd"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "aa069180be625a685e37bafcdf8454758ecc6cf4"
+git-tree-sha1 = "429b2c27a5a10fbdd0ddb4c76b493ca3b45f4629"
 libc = "glibc"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "d5df6d84250c5ae93a28feddcbdd9170c67f63233ac1b3b1c676043a46b44cc5"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "452cc4e0ef9110180f04a9a263ffc3d9706930bc5bed23d82641ff20ea37d469"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "15393273ece4d6dc970741130eecc98276ad8dfc"
+git-tree-sha1 = "754299edc3d389bbc59ae892cadffb48cea4c2d3"
 libc = "musl"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "99ba28efd36684c5e69f2e7a51a7006f68776921ab11d1172874f4674a170c12"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "a665f1e51dca97018988f4d26434afebb7f25506b187fad3eedea8dc7b9c26fc"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "defaa02e2a171b8d801e7d88985c9cf0ec010ad7"
+git-tree-sha1 = "7c793b7d9a806f68300b7bf76b7d615caf170afb"
 libc = "glibc"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "fdbe6cc19c47ff268f4a69ca18d07f4ec39e9b28e0a7a6a61fa0e9a625914a8b"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "1b3808fc3e184a773e1a0fe1f0e1ec29a131afd10dbfd096445973fca32fdea2"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.i686-linux-gnu-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e48e24b3128fb695109b4ece4c0991306da7b3ef"
+git-tree-sha1 = "690baa3a942ce6f8dd3ead11e2b02d95976148f8"
 libc = "musl"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "05d909c6998ceec6aab84e4b2eb368026b65d84cc496156df0a0950f3985f315"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "3b5c7dd9bca92e2d06b771a5a159fe75c6e4d9a045a5db4e717caf2de03e58fc"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.i686-linux-musl-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bba6faa97e1fec5c45de0d8bc732057f73584e66"
+git-tree-sha1 = "422347f6801c6c55b03d84cead1f6751fec613d4"
 os = "windows"
 
     [[ImageMagick.download]]
-    sha256 = "9e3560d97fd134c0af65cd90a51445f17af7a39b2771b357bdbc6f0c078bc9f7"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "c3a0be99a1c9bd9505b473c8c939a51c91af4dca9ec777314000297601236f16"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.i686-w64-mingw32-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "95db5da0bd2cac65748d094250cc07a01680b44f"
+git-tree-sha1 = "4c69f54dff90790f5d3a734f5c9d5d2c54118fff"
 libc = "glibc"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "bcd33340f4ab7519c437abf11b493cb235ea36ee5bb9d119b4d7cb669cc61234"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "be4cb901b040e234047cd511342fa0df7faac8bcb55c20b3b51628cae24bbce1"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6a053a8cd65f6a1b463f8019cf2b78cbd194e884"
+git-tree-sha1 = "e7f3ca8089b22e1fc8416bbfb019d4383d16326b"
 libc = "glibc"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "35dd393b725110b128d3859f9db71c083c8030adb0bd64e6a2d3606f9484616a"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "2691238712788347d4f586c5a20b2f26d1ee99fa91e1c707828d2691bc57a647"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.riscv64-linux-gnu-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "x86_64"
-git-tree-sha1 = "075aa7dfa9e65da402381d6a049beb989ef7e000"
+git-tree-sha1 = "04ece4e11fddbb047a16fcb4cc7aec743a42fdc5"
 os = "macos"
 
     [[ImageMagick.download]]
-    sha256 = "15c3c5cc888dbcb467ac81b60abbc1bfab9a2b10fd28b1b315211772578c228b"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.x86_64-apple-darwin.tar.gz"
+    sha256 = "9b440249194fd8486ef3a5b227ebd75a467f9a95e9da961487a762738376e325"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.x86_64-apple-darwin.tar.gz"
 [[ImageMagick]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f22b3f642a90589e1773961eb7d1d7c74a03fc2a"
+git-tree-sha1 = "e786ec922a643482d332c92f7007da22d42340bf"
 libc = "glibc"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "4ccd9e50dcb9aaeb301fc793d3b0879386df5ed639b44d81b3cb61caab0bd079"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "8436b0e034b0520cebb0cb0474b5f031e1a7224512395ea64588fbc63ccc4e89"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.x86_64-linux-gnu-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "25abcd0875e76e7b5ec16585c2005ee49ffdd056"
+git-tree-sha1 = "42f35cd8fc3cdd41b8cbf3d449a8d1ce614224b9"
 libc = "musl"
 os = "linux"
 
     [[ImageMagick.download]]
-    sha256 = "78c4c301c285237ed40e4f7bf24448d787e94795ac3f438812e4e48d4d39db83"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "3894fb6b7ac80d683a289ca63ab40ac964ffb360800060465ab213109e6d20ae"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.x86_64-linux-musl-cxx11.tar.gz"
 [[ImageMagick]]
 arch = "x86_64"
-git-tree-sha1 = "1ca0b82f4ce95fb54f9a084b1a1787ec050fbd64"
+git-tree-sha1 = "99106c6d047057871e978ef672ba1ab15f4f1c65"
 os = "freebsd"
 
     [[ImageMagick.download]]
-    sha256 = "ec6cf05e6de1b4ba5648f30f4ba7cf37d9744cc1b87bc5c23b9900741a921b50"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "f1440d801454655a2144659b08f829bcc9058e2a1ae20aceffd075713590afb5"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.x86_64-unknown-freebsd.tar.gz"
 [[ImageMagick]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5d95d901869f3352c92148aa02c788e1222db468"
+git-tree-sha1 = "2d77a7c4f8146151b9fb31180657532b4bd6d2ab"
 os = "windows"
 
     [[ImageMagick.download]]
-    sha256 = "546d807a64f8a4881fac628f5aa81ce334de17724621de42a0b3f892cd3020fe"
-    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2039+0/ImageMagick.v7.1.2039.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "4296b803407b19eb02e4e862ac0811d390ab6c26d80bc95836979b555c31b4ac"
+    url = "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2040+0/ImageMagick.v7.1.2040.x86_64-w64-mingw32-cxx11.tar.gz"
